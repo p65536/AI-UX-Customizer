@@ -6,6 +6,10 @@ Due to updates to the internal monitoring and coordination mechanisms, strict ve
 - Quick Text Buttons (QTB): v3.3.3+
 - Gemini Default Model Setter (GDMS): v1.2.3+
 
+## [1.6.21] - 2026-12-01
+- **Fixes**
+  - [ChatGPT] Restored custom theme background visibility around the composer after a recent UI change altered the thread-footer structure.
+
 ## [1.6.20] - 2026-11-21
 - **Fixes**
   - [ChatGPT] Fixed the scroll position jumping back to the bottom when moving toward the top with First, the Jump List, or Previous right after opening an existing chat in the new UI.
