@@ -6,6 +6,10 @@ Due to updates to the internal monitoring and coordination mechanisms, strict ve
 - Quick Text Buttons (QTB): v3.3.3+
 - Gemini Default Model Setter (GDMS): v1.2.3+
 
+## [1.6.22] - 2026-12-04
+- **Fixes**
+  - [ChatGPT] Restored native message action controls (copy, read aloud, share, etc.) and other UI elements that were unintentionally hidden by an overly broad disclaimer selector.
+
 ## [1.6.21] - 2026-12-01
 - **Fixes**
   - [ChatGPT] Restored custom theme background visibility around the composer after a recent UI change altered the thread-footer structure.
