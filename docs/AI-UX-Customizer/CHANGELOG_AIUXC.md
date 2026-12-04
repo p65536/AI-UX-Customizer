@@ -6,6 +6,10 @@ Due to updates to the internal monitoring and coordination mechanisms, strict ve
 - Quick Text Buttons (QTB): v3.3.3+
 - Gemini Default Model Setter (GDMS): v1.2.3+
 
+## [1.6.23] - 2026-12-04
+- **Fixes**
+  - [ChatGPT] Fixed an issue where the settings button in the composer could disappear and fail to reappear after sending the first message in a new chat following recent changes to ChatGPT's UI behavior.
+
 ## [1.6.22] - 2026-12-04
 - **Fixes**
   - [ChatGPT] Restored native message action controls (copy, read aloud, share, etc.) and other UI elements that were unintentionally hidden by an overly broad disclaimer selector.
