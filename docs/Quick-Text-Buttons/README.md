@@ -13,7 +13,6 @@ Currently, it supports the following AI services:
 
  - **ChatGPT**
  - **Gemini**
- - **Claude**
 
 ---
 

@@ -6,6 +6,11 @@ Due to updates to the internal monitoring and coordination mechanisms, strict ve
 - Quick Text Buttons (QTB): v3.3.3+
 - Gemini Default Model Setter (GDMS): v1.2.3+
 
+## [4.0.0] - 2026-12-06
+- **Breaking Changes**
+  - Removed support for Claude (claude.ai). I now use Claude only through Claude Code in VS Code, so I can no longer reliably test and maintain compatibility with future changes to the web interface.
+  - ChatGPT and Gemini remain supported, and your existing presets and settings carry over.
+
 ## [3.4.5] - 2026-11-05
 - **Fixes**
   - [ChatGPT] Restored button visibility and positioning in the composer toolbar following ChatGPT's recent UI layout update.
