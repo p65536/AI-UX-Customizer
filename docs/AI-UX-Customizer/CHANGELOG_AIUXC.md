@@ -6,6 +6,10 @@ Due to updates to the internal monitoring and coordination mechanisms, strict ve
 - Quick Text Buttons (QTB): v3.3.3+
 - Gemini Default Model Setter (GDMS): v1.2.3+
 
+## [1.6.24] - 2026-12-18
+- **Fixes**
+  - [ChatGPT] Restored custom theme background visibility around the composer after a ChatGPT UI change brought back the fixed background and gradient at the bottom of the chat.
+
 ## [1.6.23] - 2026-12-04
 - **Fixes**
   - [ChatGPT] Fixed an issue where the settings button in the composer could disappear and fail to reappear after sending the first message in a new chat following recent changes to ChatGPT's UI behavior.
