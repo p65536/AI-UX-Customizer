@@ -1,6 +1,13 @@
 # ChatGPT Work Pet Scaler (CWPS)
 
-**For downloads and changelogs, please see the [main README](../../README.md)**
+> [!IMPORTANT]
+> **Maintenance suspended (2026-12-22)**
+>
+> Due to recent changes to ChatGPT's UI, Work pets are no longer reliably appearing in my testing environment.
+>
+> Maintenance of CWPS has therefore been suspended indefinitely. Existing users who no longer see Work pets can disable or uninstall the script.
+>
+> Pet customization may be reconsidered depending on future changes to ChatGPT.
 
 ---
 

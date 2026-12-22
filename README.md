@@ -29,7 +29,6 @@
   - <img src="https://p65536.github.io/p65536/images/icons/aiuxc.svg" width="18" height="18" align="center"> [1. AI UX Customizer (AIUXC)](#1-ai-ux-customizer-aiuxc)
   - <img src="https://p65536.github.io/p65536/images/icons/qtb.svg" width="18" height="18" align="center"> [2. Quick Text Buttons (QTB)](#2-quick-text-buttons-qtb)
   - <img src="https://p65536.github.io/p65536/images/icons/gdms.svg" width="18" height="18" align="center"> [3. Gemini Default Model Setter (GDMS)](#3-gemini-default-model-setter-gdms)
-  - <img src="https://p65536.github.io/p65536/images/icons/cwps.svg" width="18" height="18" align="center"> [4. ChatGPT Work Pet Scaler (CWPS)](#4-chatgpt-work-pet-scaler-cwps)
 - [Installation](#installation)
 - [Updating](#updating)
 - [Tested Environment](#tested-environment)
@@ -45,14 +44,14 @@ It integrates powerful theme and navigation features into a single codebase, all
 
 ## Recent Updates
 
+### 2026-12-22
+- Suspended maintenance of `ChatGPT Work Pet Scaler` (CWPS). [Details](./docs/ChatGPT-Work-Pet-Scaler/README.md)
+
 ### 2026-12-18
 - Updated `AI UX Customizer` (1.6.23 -> 1.6.24)
 
 ### 2026-12-06
 - Updated `Quick Text Buttons` (3.4.5 -> 4.0.0)
-
-### 2026-12-04
-- Updated `AI UX Customizer` (1.6.21 -> 1.6.23)
 
 ---
 
@@ -103,24 +102,6 @@ Automatically selects your preferred Gemini model (e.g., "Flash" or "Pro") and t
 
 ![Extension Menu](./docs/Gemini-Default-Model-Setter/images/menu.png)  
 ![Settings Modal](./docs/Gemini-Default-Model-Setter/images/settings.png)  
-
----
-
-### 4. ChatGPT Work Pet Scaler (CWPS)
-
-Enlarges ChatGPT Work pets with configurable scaling while preserving usable layout around the composer and activity display.
-
-| Platform | GitHub | Greasy Fork | Version | Last Updated | Changelog |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **ChatGPT** | [![Download](https://img.shields.io/badge/Download-blue?style=flat-square&logo=download)](https://raw.githubusercontent.com/p65536/AI-UX-Customizer/main/scripts/ChatGPT-Work-Pet-Scaler/ChatGPT-Work-Pet-Scaler.user.js) | [![Greasy Fork](https://img.shields.io/badge/Install-green?style=flat-square&logo=greasyfork)](https://greasyfork.org/en/scripts/598030-chatgpt-work-pet-scaler) | 1.0.1 | 2026-11-20 | [View](./docs/ChatGPT-Work-Pet-Scaler/CHANGELOG_CWPS.md) |
-
-**[View Detailed Features & Manual for ChatGPT Work Pet Scaler](./docs/ChatGPT-Work-Pet-Scaler/README.md)**
-
-| x1 (ChatGPT default) | x7 (CWPS default) |
-| :---: | :---: |
-| ![ChatGPT Work Pet at x1 scale](./docs/ChatGPT-Work-Pet-Scaler/images/cwps_working_x1.webp) | ![ChatGPT Work Pet at x7 scale](./docs/ChatGPT-Work-Pet-Scaler/images/cwps_working.webp) |
-
-*Shown using the author's original character **Nyappi**. The surrounding theme is provided by AI UX Customizer (AIUXC).*
 
 ---
 
