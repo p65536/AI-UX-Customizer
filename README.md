@@ -44,14 +44,14 @@ It integrates powerful theme and navigation features into a single codebase, all
 
 ## Recent Updates
 
+### 2026-12-25
+- Updated `Gemini Default Model Setter` (1.6.5 -> 1.6.6)
+
 ### 2026-12-22
 - Suspended maintenance of `ChatGPT Work Pet Scaler` (CWPS). [Details](./docs/ChatGPT-Work-Pet-Scaler/README.md)
 
 ### 2026-12-18
 - Updated `AI UX Customizer` (1.6.23 -> 1.6.24)
-
-### 2026-12-06
-- Updated `Quick Text Buttons` (3.4.5 -> 4.0.0)
 
 ---
 
@@ -96,7 +96,7 @@ Automatically selects your preferred Gemini model (e.g., "Flash" or "Pro") and t
 
 | Platform | GitHub | Greasy Fork | Version | Last Updated | Changelog |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Gemini** | [![Download](https://img.shields.io/badge/Download-blue?style=flat-square&logo=download)](https://raw.githubusercontent.com/p65536/AI-UX-Customizer/main/scripts/Gemini-Default-Model-Setter/Gemini-Default-Model-Setter.user.js) | [![Greasy Fork](https://img.shields.io/badge/Install-green?style=flat-square&logo=greasyfork)](https://greasyfork.org/en/scripts/578088-gemini-default-model-setter) | 1.6.5 | 2026-11-19 | [View](./docs/Gemini-Default-Model-Setter/CHANGELOG_GDMS.md) |
+| **Gemini** | [![Download](https://img.shields.io/badge/Download-blue?style=flat-square&logo=download)](https://raw.githubusercontent.com/p65536/AI-UX-Customizer/main/scripts/Gemini-Default-Model-Setter/Gemini-Default-Model-Setter.user.js) | [![Greasy Fork](https://img.shields.io/badge/Install-green?style=flat-square&logo=greasyfork)](https://greasyfork.org/en/scripts/578088-gemini-default-model-setter) | 1.6.6 | 2026-12-25 | [View](./docs/Gemini-Default-Model-Setter/CHANGELOG_GDMS.md) |
 
 **[View Detailed Features & Manual for Gemini Default Model Setter](./docs/Gemini-Default-Model-Setter/README.md)**
 
