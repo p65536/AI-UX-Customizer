@@ -29,6 +29,7 @@
   - <img src="https://p65536.github.io/p65536/images/icons/aiuxc.svg" width="18" height="18" align="center"> [1. AI UX Customizer (AIUXC)](#1-ai-ux-customizer-aiuxc)
   - <img src="https://p65536.github.io/p65536/images/icons/qtb.svg" width="18" height="18" align="center"> [2. Quick Text Buttons (QTB)](#2-quick-text-buttons-qtb)
   - <img src="https://p65536.github.io/p65536/images/icons/gdms.svg" width="18" height="18" align="center"> [3. Gemini Default Model Setter (GDMS)](#3-gemini-default-model-setter-gdms)
+  - <img src="https://p65536.github.io/p65536/images/icons/gcexp.svg" width="18" height="18" align="center"> [4. Gemini Chat Exporter (GCEXP)](#4-gemini-chat-exporter-gcexp)
 - [Installation](#installation)
 - [Updating](#updating)
 - [Tested Environment](#tested-environment)
@@ -45,6 +46,7 @@ It integrates powerful theme and navigation features into a single codebase, all
 ## Recent Updates
 
 ### 2026-12-25
+- **[New script]** Added `Gemini Chat Exporter` (GCEXP) (1.0.0)
 - Updated `Gemini Default Model Setter` (1.6.5 -> 1.6.6)
 
 ### 2026-12-22
@@ -102,6 +104,24 @@ Automatically selects your preferred Gemini model (e.g., "Flash" or "Pro") and t
 
 ![Extension Menu](./docs/Gemini-Default-Model-Setter/images/menu.png)  
 ![Settings Modal](./docs/Gemini-Default-Model-Setter/images/settings.png)  
+
+---
+
+### 4. Gemini Chat Exporter (GCEXP)
+
+Saves the Gemini chat you have open as a Markdown file with a single click. Tables, code blocks, and math formulas are preserved.
+
+**Note:** Only messages already loaded in the page are saved. For long chats, scroll up to load older messages first.
+
+| Platform | GitHub | Greasy Fork | Version | Last Updated | Changelog |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Gemini** | [![Download](https://img.shields.io/badge/Download-blue?style=flat-square&logo=download)](https://raw.githubusercontent.com/p65536/AI-UX-Customizer/main/scripts/Gemini-Chat-Exporter/Gemini-Chat-Exporter.user.js) | [![Greasy Fork](https://img.shields.io/badge/Install-green?style=flat-square&logo=greasyfork)](https://greasyfork.org/en/scripts/612882-gemini-chat-exporter) | 1.0.0 | 2026-12-25 | [View](./docs/Gemini-Chat-Exporter/CHANGELOG_GCEXP.md) |
+
+**[View Detailed Features & Manual for Gemini Chat Exporter](./docs/Gemini-Chat-Exporter/README.md)**
+
+![Save MD Button](./docs/Gemini-Chat-Exporter/images/gcexp_button.webp)
+
+**Note:** The theme and navigation controls in the screenshot belong to [**AI UX Customizer (AIUXC)**](./docs/AI-UX-Customizer/README.md), a separate userscript that works seamlessly alongside GCEXP.
 
 ---
 
